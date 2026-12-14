@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Algebra 2 Flashcards</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f0f4f8;
+      text-align: center;
+      padding: 20px;
+    }
+
+    /* Animation that plays when the page opens */
+    @keyframes dropIn {
+      from {
+         opacity: 0;
+        transform: translateY(-25px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    h1 {
+      color: #2c3e50;
+      animation: dropIn 1s ease-out;
+    }
+
+    p.instructions {
+      color: #555;
+      margin-bottom: 25px;
+    }
+
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    /* Flashcard styling */
+    .card {
+      background-color: white;
+      border: 2px solid #3498db;
+      border-radius: 10px;
+      width: 200px;
+      height: 150px;
+      padding: 15px;
+      box-sizing: border-box;
+      cursor: pointer;
+    }
+
+    .question {
+      font-weight: bold;
+      color: #2c3e50;
+      margin-bottom: 15px;
+    }
+
+    /* Hidden answer until hover */
+    .answer {
+      background-color: #d6eaf8;
+      color: #1b4f72;
+      padding: 8px;
+      border-radius: 6px;
+      opacity: 0;
+      transform: scale(0.9);
+      transition: opacity 0.4s ease, transform 0.4s ease;
+    }
+
+    /* Reveal answer on hover */
+    .card:hover .answer {
+      opacity: 1;
+      transform: scale(1);
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Algebra 2 Review Flashcards</h1>
+  <p class="instructions">Hover over (or tap) a card to reveal the answer!</p>
+
+  <div class="container">
+    <div class="card">
+      <div class="question">1. What is the quadratic formula?</div>
+      <div class="answer">x = (-b ± √(b² - 4ac)) / 2a</div>
+    </div>
+
+    <div class="card">
+      <div class="question">2. Factor: x² - 9</div>
+      <div class="answer">(x + 3)(x - 3)</div>
+    </div>
+
+    <div class="card">
+      <div class="question">3. What does i² equal?</div>
+      <div class="answer">-1</div>
+    </div>
+
+    <div class="card">
+      <div class="question">4. Solve: log₂(8) = x</div>
+      <div class="answer">x = 3</div>
+    </div>
+
+    <div class="card">
+      <div class="question">5. What is the vertex form of a parabola?</div>
+      <div class="answer">y = a(x - h)² + k</div>
+    </div>
+
+    <div class="card">
+      <div class="question">6. Solve: 3^(x + 1) = 9</div>
+      <div class="answer">x = 1</div>
+    </div>
+
+    <div class="card">
+      <div class="question">7. What is the vertical asymptote of y = 1 / (x - 4)?</div>
+       <div class="answer">x = 4</div>
+    </div>
+
+    <div class="card">
+      <div class="question">8. Simplify: (x³)(x⁴)</div>
+      <div class="answer">x⁷</div>
+    </div>
+  </div>
+
+</body>
+</html>
